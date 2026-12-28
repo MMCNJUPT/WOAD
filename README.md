@@ -226,4 +226,4 @@ WOAD-Moblie-ObjectDetection\app\src\main\java\org\tensorflow\lite\examples\detec
 WOAD-Moblie-ObjectDetection\app\src\main\java\org\tensorflow\lite\examples\detection\tflite\YoloV5ClassifierDetect.java
 ```
 ## License
-Please see the `LICENSE.txt` for further details.
+Please see the `LICENSE` for further details.
